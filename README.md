@@ -21,7 +21,7 @@ Fixed price, published on the site. Based in Ambato, Ecuador — UTC−5, the sa
 
 **[Jade](https://tujade.com)** — Multi-tenant ERP for small and mid-size businesses, with double-entry accounting as the system of record. Sole architect and developer.
 `NestJS` `Prisma` `PostgreSQL 16` `React` `TypeScript` `Docker`
-Running in production on a single 4 vCPU VPS / 4 GB VPS · ~140k lines of TypeScript, 141 data models, 50+ backend modules · schema-per-tenant isolation with subdomain routing · ~100 Jest and Playwright suites behind an automated QA gate · ADR-driven architecture records
+Running in production on a single 4 vCPU / 4 GB VPS · ~140k lines of TypeScript, 141 data models, 50+ backend modules · schema-per-tenant isolation with subdomain routing · ~100 Jest and Playwright suites behind an automated QA gate · ADR-driven architecture records
 
 **[canchaYa](https://micanchaya.com)** — Tournament management and ticketing platform running live competitions in production. Sole architect and developer.
 `React` `TypeScript` `Node.js` `PostgreSQL` `Kotlin` `Jetpack Compose`
